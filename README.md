@@ -10,8 +10,8 @@ The bundle is kept simple and without strict configuration. This allows customiz
 
 ## Requirements
 
-- PHP v8.2.x
-- Symfony v7.3.x
+- PHP v8.2.x (Symfony 8.x requires PHP v8.4.x)
+- Symfony v7.3.x, v7.4.x or v8.2.x
 - Bootstrap v5.3.x
 
 ## Installation

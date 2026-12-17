@@ -11,7 +11,7 @@ The bundle is kept simple and without strict configuration. This allows customiz
 ## Requirements
 
 - PHP v8.2.x (Symfony 8.x requires PHP v8.4.x)
-- Symfony v7.3.x, v7.4.x or v8.2.x
+- Symfony v7.4.x or v8.2.x
 - Symfony UX Twig Component v2.31+ or v3.x (v3.x requires PHP v8.4.x and Symfony v7.4+)
 - Bootstrap v5.3.x
 

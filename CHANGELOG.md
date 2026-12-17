@@ -9,7 +9,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
-- Support for Symfony 8.2.
 - Support for `symfony/ux-twig-component` 3.x.
 
 ### Changed
@@ -19,6 +18,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Removed
 
 - Symfony 7.3 from the tested versions (end of life, blocked by Composer due to security advisories).
+
+## 0.5.0 - 2026-12-17
+
+### Added
+
+- Support for Symfony 8.2.
 
 ## 0.4.0 - 2026-04-27
 

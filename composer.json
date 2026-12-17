@@ -14,9 +14,9 @@
     ],
     "require": {
         "php": ">=8.2",
-        "symfony/framework-bundle": "^7.0 || ^8.0",
+        "symfony/framework-bundle": "^7.4 || ^8.0",
         "symfony/ux-twig-component": "^2.31 || ^3.0",
-        "symfony/twig-bundle": "^7.0 || ^8.0",
+        "symfony/twig-bundle": "^7.4 || ^8.0",
         "twig/html-extra": "^3.22",
         "twig/extra-bundle": "^3.22"
     },

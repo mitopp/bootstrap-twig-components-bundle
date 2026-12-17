@@ -12,6 +12,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Support for Symfony 8.2.
 - Support for `symfony/ux-twig-component` 3.x.
 
+### Changed
+
+- Require Symfony 7.4 or higher (`symfony/framework-bundle` and `symfony/twig-bundle`).
+
 ### Removed
 
 - Symfony 7.3 from the tested versions (end of life, blocked by Composer due to security advisories).

@@ -34,6 +34,10 @@ class TestKernel extends Kernel
             'test' => true,
         ]);
 
+        $container->extension('twig_component', [
+            'anonymous_template_directory' => 'components/',
+        ]);
+
         $builder->setParameter('kernel.secret', 'test');
     }
 }

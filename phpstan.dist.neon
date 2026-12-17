@@ -9,3 +9,4 @@ parameters:
     parallel:
         maximumNumberOfProcesses: 4
     excludePaths:
+        - config/reference.php (?)
